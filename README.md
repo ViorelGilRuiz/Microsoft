@@ -1,12 +1,18 @@
 # CertifyHub
 
-Base en desarrollo para aprender certificaciones Microsoft. No está afiliada a Microsoft. La interfaz contiene una lección y una pregunta originales de demostración, no preguntas oficiales. Las métricas aparecen sin datos y la selección de ruta solo dura la sesión; aún no hay progreso sincronizado.
+## Práctica AZ-900
+
+El panel de práctica incluye rondas de 5 o 10 preguntas originales, corrección inmediata con nota sobre diez y un reintento de las preguntas falladas. Los tests cortos cubren los tres dominios de la [guía de Microsoft Learn](https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/az-900).
+
+El profesor consulta explicaciones y buenas prácticas del material local y enlaza su fuente oficial. Indica cuando no encuentra material para la duda. La corrección ocurre en el servidor. El resultado de la ronda se mantiene en la página y todavía no se sincroniza con el perfil.
+
+Base en desarrollo para aprender certificaciones Microsoft. No está afiliada a Microsoft. La interfaz contiene una lección introductoria y preguntas originales de práctica, distintas de las preguntas oficiales. Las métricas aparecen sin datos y la selección de ruta solo dura la sesión; aún no hay progreso sincronizado.
 
 ## Estado
 
 - Next.js App Router, TypeScript estricto, interfaz adaptable, tema claro/oscuro y catálogo AZ-900, SC-900 y AZ-104.
 - Acceso con correo y contraseña mediante Supabase cuando está configurado. El registro puede requerir confirmación por correo según la configuración del proyecto.
-- Migraciones iniciales de contenido y datos privados con RLS. Las claves de respuestas viven en un esquema privado; los intentos todavía no se pueden escribir desde el cliente. **Las migraciones no han sido aplicadas ni verificadas contra una instancia de Supabase.** La pregunta de demostración se corrige con una acción de servidor y no constituye el motor de evaluación previsto.
+- Migraciones iniciales de contenido y datos privados con RLS. Las claves de respuestas viven en un esquema privado; los intentos todavía no se pueden escribir desde el cliente. **Las migraciones no han sido aplicadas ni verificadas contra una instancia de Supabase.** Las rondas de práctica se corrigen con acciones de servidor.
 - Manifest e icono SVG iniciales. Faltan iconos PNG para instalación compatible con iOS y pruebas de instalación; no existe soporte offline.
 
 ## Desarrollo
